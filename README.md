@@ -1,2 +1,73 @@
-# data-analytics-portfolio
-Portfolio of data analytics projects including Python, SQL, and data visualization.
+# 📊 Data Analytics Portfolio
+
+Welcome to my data analytics portfolio.  
+This repository contains a collection of projects where I explore real datasets using Python, SQL, and data visualization tools.
+
+---
+
+# 👩‍💻 About Me
+
+I am passionate about data analytics and enjoy uncovering insights from data through exploratory analysis, visualization, and statistical thinking.
+
+I am currently developing my skills in:
+
+- Python (Pandas, NumPy)
+- SQL
+- Data visualization
+- Exploratory Data Analysis (EDA)
+
+---
+
+# 📂 Projects
+
+## 🎵 Spotify Top 50 (2020) – Exploratory Data Analysis
+
+Analysis of Spotify's Top 50 tracks to explore patterns in commercially successful songs.
+
+**Key topics:**
+- Genre representation
+- Audio feature analysis
+- Artist distribution
+- Feature correlations
+
+🔗 Repository:  
+https://github.com/YOURUSERNAME/spotify-eda
+
+---
+
+## 📚 Coursera Courses – Exploratory Data Analysis
+
+Analysis of Coursera's course catalog to explore factors influencing course popularity and learner engagement.
+
+**Key topics:**
+
+- Enrollment distribution
+- Course ratings vs popularity
+- Provider analysis
+- Topic popularity
+
+🔗 Repository:  
+https://github.com/YOURUSERNAME/coursera-course-analysis
+
+---
+
+# 🛠 Tools Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Jupyter Notebook
+
+---
+
+# 🚀 Future Projects
+
+Planned additions to this portfolio:
+
+- SQL analytics projects
+- Power BI dashboards
+- A/B testing analysis
+- Customer segmentation projects
