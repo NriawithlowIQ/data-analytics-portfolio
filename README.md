@@ -31,7 +31,7 @@ Analysis of Spotify's Top 50 tracks to explore patterns in commercially successf
 - Feature correlations
 
 🔗 Repository:  
-https://github.com/YOURUSERNAME/spotify-eda
+https://github.com/NriawithlowIQ/spotify-eda
 
 ---
 
@@ -47,7 +47,7 @@ Analysis of Coursera's course catalog to explore factors influencing course popu
 - Topic popularity
 
 🔗 Repository:  
-https://github.com/YOURUSERNAME/coursera-course-analysis
+https://github.com/NriawithlowIQ/coursera-course-analysis
 
 ---
 
