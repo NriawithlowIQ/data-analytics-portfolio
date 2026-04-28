@@ -49,7 +49,21 @@ Analysis of Coursera's course catalog to explore factors influencing course popu
 🔗 Repository:  
 https://github.com/NriawithlowIQ/coursera-course-analysis
 
----
+## ❤️ Cardiovascular Disease Prediction – Logistic Regression
+
+Analysis and modeling of cardiovascular disease risk to predict the likelihood of a 10-year coronary heart disease (CHD) event using logistic regression.
+
+**Key topics:**
+
+- Data cleaning & preprocessing
+- Handling imbalanced data
+- Feature scaling & selection
+- Logistic regression modeling
+- Model evaluation (ROC & Precision-Recall)
+- Threshold optimization (F2 score focus)
+
+🔗 Repository:
+https://github.com/NriawithlowIQ/Cardiovascular-Disease-Prediction-Logistic-Regression
 
 # 🛠 Tools Used
 
