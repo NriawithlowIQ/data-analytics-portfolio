@@ -20,10 +20,26 @@ I am currently developing my skills in:
 
 # 📂 Projects
 
+## 🎮 Steam Games Analysis (2025) – Exploratory Data Analysis & Machine Learning
+
+Analysis of Steam games data to identify factors associated with game success and build predictive models for success classification.
+
+**Key topics:**
+
+- Data cleaning and feature engineering
+- Genre and engagement analysis
+- Success factor identification
+- Predictive modeling (Logistic Regression & Random Forest)
+- Feature importance and model evaluation
+
+🔗 Repository:
+
+https://github.com/NriawithlowIQ/Steam-game-success-analysis
+
 ## 🎵 Spotify Top 50 (2020) – Exploratory Data Analysis
 
 Analysis of Spotify's Top 50 tracks to explore patterns in commercially successful songs.
-
+](https://github.com/NriawithlowIQ/Steam-game-success-analysis)
 **Key topics:**
 - Genre representation
 - Audio feature analysis
